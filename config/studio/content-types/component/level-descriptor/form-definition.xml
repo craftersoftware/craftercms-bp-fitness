@@ -4,7 +4,7 @@
    <description/>
    <objectType>component</objectType>
    <content-type>/component/level-descriptor</content-type>
-   <imageThumbnail />
+   <imageThumbnail/>
    <properties>
       <property>
          <name>display-template</name>
@@ -134,4 +134,6 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>false</previewable>
+   <noThumbnail>true</noThumbnail>
 </form>
