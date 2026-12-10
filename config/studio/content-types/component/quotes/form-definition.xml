@@ -4,20 +4,20 @@
    <description/>
    <objectType>component</objectType>
    <content-type>/component/quotes</content-type>
-   <imageThumbnail />
+   <imageThumbnail/>
    <quickCreate>false</quickCreate>
    <quickCreatePath/>
    <properties>
       <property>
          <name>display-template</name>
          <label>Display Template</label>
-         <value><![CDATA[/templates/web/components/quotes.ftl]]></value>
+         <value>/templates/web/components/quotes.ftl</value>
          <type>template</type>
       </property>
       <property>
          <name>merge-strategy</name>
          <label>Merge Strategy</label>
-         <value><![CDATA[inherit-levels]]></value>
+         <value>inherit-levels</value>
          <type>string</type>
       </property>
       <property>
@@ -44,12 +44,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -71,19 +71,19 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                </constraints>
@@ -113,7 +113,7 @@
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                </constraints>
@@ -129,12 +129,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -144,14 +144,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                   <constraint>
@@ -172,7 +172,7 @@
                <properties>
                   <property>
                      <name>datasource</name>
-                     <value><![CDATA[colorSource]]></value>
+                     <value>colorSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -189,7 +189,7 @@
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                </constraints>
@@ -205,22 +205,22 @@
                <properties>
                   <property>
                      <name>cols</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>rows</name>
-                     <value><![CDATA[5]]></value>
+                     <value>5</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[350]]></value>
+                     <value>350</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>allowResize</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </property>
                   <property>
@@ -248,7 +248,7 @@
                <properties>
                   <property>
                      <name>datasource</name>
-                     <value><![CDATA[quotesStyleSource]]></value>
+                     <value>quotesStyleSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -281,12 +281,12 @@
                <properties>
                   <property>
                      <name>width</name>
-                     <value><![CDATA[{ "exact":"", "min":"", "max":"" }]]></value>
+                     <value>{ "exact":"", "min":"", "max":"" }</value>
                      <type>range</type>
                   </property>
                   <property>
                      <name>height</name>
-                     <value><![CDATA[{ "exact":"", "min":"", "max":"" }]]></value>
+                     <value>{ "exact":"", "min":"", "max":"" }</value>
                      <type>range</type>
                   </property>
                   <property>
@@ -301,7 +301,7 @@
                   </property>
                   <property>
                      <name>imageManager</name>
-                     <value><![CDATA[uploadImages,existenImages]]></value>
+                     <value>uploadImages,existenImages</value>
                      <type>datasource:image</type>
                   </property>
                   <property>
@@ -329,17 +329,17 @@
                <properties>
                   <property>
                      <name>minSize</name>
-                     <value><![CDATA[1]]></value>
+                     <value>1</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxSize</name>
-                     <value><![CDATA[10]]></value>
+                     <value>10</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[quotesSource]]></value>
+                     <value>quotesSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -378,12 +378,12 @@
          <properties>
             <property>
                <name>dataType</name>
-               <value><![CDATA[[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true},{"value":"value_i","label":"Integer","selected":false},{"value":"value_f","label":"Float","selected":false},{"value":"value_dt","label":"Date","selected":false},{"value":"value_html","label":"HTML","selected":false}]]]></value>
+               <value>[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true},{"value":"value_i","label":"Integer","selected":false},{"value":"value_f","label":"Float","selected":false},{"value":"value_dt","label":"Date","selected":false},{"value":"value_html","label":"HTML","selected":false}]</value>
                <type>undefined</type>
             </property>
             <property>
                <name>options</name>
-               <value><![CDATA[[{"key":"quote","value":"Quote"},{"key":"news","value":"News"},{"key":"testimonial","value":"Testimonials"}]]]></value>
+               <value>[{"key":"quote","value":"Quote"},{"key":"news","value":"News"},{"key":"testimonial","value":"Testimonials"}]</value>
                <type>undefined</type>
             </property>
             <property>
@@ -401,7 +401,7 @@
          <properties>
             <property>
                <name>repoPath</name>
-               <value><![CDATA[/static-assets/images/page/{objectId}]]></value>
+               <value>/static-assets/images/page/{objectId}</value>
                <type>undefined</type>
             </property>
          </properties>
@@ -414,7 +414,7 @@
          <properties>
             <property>
                <name>repoPath</name>
-               <value><![CDATA[/static-assets/images/]]></value>
+               <value>/static-assets/images/</value>
                <type>undefined</type>
             </property>
          </properties>
@@ -427,12 +427,12 @@
          <properties>
             <property>
                <name>dataType</name>
-               <value><![CDATA[[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true},{"value":"value_i","label":"Integer","selected":false},{"value":"value_f","label":"Float","selected":false},{"value":"value_dt","label":"Date","selected":false},{"value":"value_html","label":"HTML","selected":false}]]]></value>
+               <value>[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true},{"value":"value_i","label":"Integer","selected":false},{"value":"value_f","label":"Float","selected":false},{"value":"value_dt","label":"Date","selected":false},{"value":"value_html","label":"HTML","selected":false}]</value>
                <type>undefined</type>
             </property>
             <property>
                <name>options</name>
-               <value><![CDATA[[{"key":"#fff","value":"White"},{"key":"#333","value":"Dark Navi"}]]]></value>
+               <value>[{"key":"#fff","value":"White"},{"key":"#333","value":"Dark Navi"}]</value>
                <type>undefined</type>
             </property>
             <property>
@@ -450,37 +450,37 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/site/components/items/quotes-item/]]></value>
+               <value>/site/components/items/quotes-item/</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/site/components/items/quotes-item/]]></value>
+               <value>/site/components/items/quotes-item/</value>
                <type>string</type>
             </property>
             <property>
                <name>contentTypes</name>
-               <value><![CDATA[/component/quote-item]]></value>
+               <value>/component/quote-item</value>
                <type>contentTypes</type>
             </property>
             <property>
@@ -491,4 +491,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>false</previewable>
 </form>

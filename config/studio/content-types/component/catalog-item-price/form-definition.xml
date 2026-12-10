@@ -4,20 +4,20 @@
    <description/>
    <objectType>component</objectType>
    <content-type>/component/catalog-item-price</content-type>
-   <imageThumbnail />
+   <imageThumbnail/>
    <quickCreate>false</quickCreate>
    <quickCreatePath/>
    <properties>
       <property>
          <name>display-template</name>
          <label>Display Template</label>
-         <value><![CDATA[/templates/web/components/catalog-item/catalog-item-price.ftl]]></value>
+         <value>/templates/web/components/catalog-item/catalog-item-price.ftl</value>
          <type>template</type>
       </property>
       <property>
          <name>merge-strategy</name>
          <label>Merge Strategy</label>
-         <value><![CDATA[inherit-levels]]></value>
+         <value>inherit-levels</value>
          <type>string</type>
       </property>
       <property>
@@ -44,12 +44,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -71,19 +71,19 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                </constraints>
@@ -106,12 +106,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -121,14 +121,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                   <constraint>
@@ -149,12 +149,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -164,14 +164,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                   <constraint>
@@ -215,12 +215,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -230,7 +230,7 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
@@ -258,12 +258,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[100]]></value>
+                     <value>100</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[600]]></value>
+                     <value>600</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -273,14 +273,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                   <constraint>
@@ -306,12 +306,12 @@
                   </property>
                   <property>
                      <name>maxSize</name>
-                     <value><![CDATA[9]]></value>
+                     <value>9</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[servicesSource]]></value>
+                     <value>servicesSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -350,37 +350,37 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/site/components/items/service/]]></value>
+               <value>/site/components/items/service/</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/site/components/items/service/]]></value>
+               <value>/site/components/items/service/</value>
                <type>string</type>
             </property>
             <property>
                <name>contentTypes</name>
-               <value><![CDATA[/component/service]]></value>
+               <value>/component/service</value>
                <type>contentTypes</type>
             </property>
             <property>
@@ -391,4 +391,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>false</previewable>
 </form>

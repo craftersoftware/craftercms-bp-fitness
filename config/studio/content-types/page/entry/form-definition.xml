@@ -4,20 +4,14 @@
    <description>Page with a header, footer and flexible content</description>
    <objectType>page</objectType>
    <content-type>/page/entry</content-type>
-   <imageThumbnail />
+   <imageThumbnail/>
    <quickCreate>false</quickCreate>
    <quickCreatePath/>
    <properties>
       <property>
-         <name>placeInNav</name>
-         <label>Show In Nav</label>
-         <value><![CDATA[true]]></value>
-         <type>boolean</type>
-      </property>
-      <property>
          <name>display-template</name>
          <label>Display Template</label>
-         <value><![CDATA[/templates/web/entry.ftl]]></value>
+         <value>/templates/web/entry.ftl</value>
          <type>template</type>
       </property>
       <property>
@@ -44,12 +38,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -76,12 +70,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[60]]></value>
+                     <value>60</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -91,14 +85,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>int</type>
                   </constraint>
                </constraints>
@@ -121,12 +115,12 @@
                <properties>
                   <property>
                      <name>size</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>maxlength</name>
-                     <value><![CDATA[50]]></value>
+                     <value>50</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -136,14 +130,14 @@
                   </property>
                   <property>
                      <name>tokenize</name>
-                     <value><![CDATA[false]]></value>
+                     <value>false</value>
                      <type>boolean</type>
                   </property>
                </properties>
                <constraints>
                   <constraint>
                      <name>required</name>
-                     <value><![CDATA[true]]></value>
+                     <value>true</value>
                      <type>boolean</type>
                   </constraint>
                   <constraint>
@@ -169,12 +163,12 @@
                   </property>
                   <property>
                      <name>maxSize</name>
-                     <value><![CDATA[1]]></value>
+                     <value>1</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[headerSource]]></value>
+                     <value>headerSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -217,7 +211,7 @@
                <properties>
                   <property>
                      <name>minSize</name>
-                     <value><![CDATA[1]]></value>
+                     <value>1</value>
                      <type>int</type>
                   </property>
                   <property>
@@ -227,7 +221,7 @@
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[pageSectionsSource]]></value>
+                     <value>pageSectionsSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -275,7 +269,7 @@
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[scripts]]></value>
+                     <value>scripts</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -318,12 +312,12 @@
                   </property>
                   <property>
                      <name>maxSize</name>
-                     <value><![CDATA[1]]></value>
+                     <value>1</value>
                      <type>int</type>
                   </property>
                   <property>
                      <name>itemManager</name>
-                     <value><![CDATA[footerSource]]></value>
+                     <value>footerSource</value>
                      <type>datasource:item</type>
                   </property>
                   <property>
@@ -367,7 +361,7 @@
          <properties>
             <property>
                <name>repoPath</name>
-               <value><![CDATA[/static-assets/images/pages/{objectId}/]]></value>
+               <value>/static-assets/images/pages/{objectId}/</value>
                <type>undefined</type>
             </property>
          </properties>
@@ -380,37 +374,37 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/site/components/header]]></value>
+               <value>/site/components/header</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/site/components/header]]></value>
+               <value>/site/components/header</value>
                <type>string</type>
             </property>
             <property>
                <name>contentTypes</name>
-               <value><![CDATA[/component/header]]></value>
+               <value>/component/header</value>
                <type>contentTypes</type>
             </property>
             <property>
@@ -428,37 +422,37 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/site/components/page-sections]]></value>
+               <value>/site/components/page-sections</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/site/components/page-sections]]></value>
+               <value>/site/components/page-sections</value>
                <type>string</type>
             </property>
             <property>
                <name>contentTypes</name>
-               <value><![CDATA[/component/catalog,/component/newsletter,/component/overview,/component/quotes,/component/trainers]]></value>
+               <value>/component/catalog,/component/newsletter,/component/overview,/component/quotes,/component/trainers</value>
                <type>contentTypes</type>
             </property>
             <property>
@@ -476,32 +470,32 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/scripts/components]]></value>
+               <value>/scripts/components</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/scripts/components]]></value>
+               <value>/scripts/components</value>
                <type>string</type>
             </property>
             <property>
@@ -524,37 +518,37 @@
          <properties>
             <property>
                <name>allowShared</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>allowEmbedded</name>
-               <value><![CDATA[false]]></value>
+               <value>false</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableBrowse</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>enableSearch</name>
-               <value><![CDATA[true]]></value>
+               <value>true</value>
                <type>boolean</type>
             </property>
             <property>
                <name>baseRepositoryPath</name>
-               <value><![CDATA[/site/components/footer]]></value>
+               <value>/site/components/footer</value>
                <type>string</type>
             </property>
             <property>
                <name>baseBrowsePath</name>
-               <value><![CDATA[/site/components/footer]]></value>
+               <value>/site/components/footer</value>
                <type>string</type>
             </property>
             <property>
                <name>contentTypes</name>
-               <value><![CDATA[/component/footer]]></value>
+               <value>/component/footer</value>
                <type>contentTypes</type>
             </property>
             <property>
@@ -565,4 +559,5 @@
          </properties>
       </datasource>
    </datasources>
+   <previewable>true</previewable>
 </form>
