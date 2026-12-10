@@ -9,12 +9,6 @@
    <quickCreatePath/>
    <properties>
       <property>
-         <name>placeInNav</name>
-         <label>Show In Nav</label>
-         <value>true</value>
-         <type>boolean</type>
-      </property>
-      <property>
          <name>display-template</name>
          <label>Display Template</label>
          <value>/templates/web/entry.ftl</value>
@@ -566,5 +560,4 @@
       </datasource>
    </datasources>
    <previewable>true</previewable>
-   <noThumbnail>true</noThumbnail>
 </form>
